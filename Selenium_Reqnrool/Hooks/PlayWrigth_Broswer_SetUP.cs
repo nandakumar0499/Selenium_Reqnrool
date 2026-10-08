@@ -34,11 +34,6 @@ namespace Selenium_Reqnrool.Hooks
             page = await context.NewPageAsync();
         }
 
-
-
-
-
-
         [AfterScenario]
         public static async Task AfterScenario()
         {
