@@ -19,6 +19,10 @@ namespace Selenium_Reqnrool.StepDefinitions
         public void GivenNavigateToTheBroswer()
         {
            
+
+
+
+
         }
 
         [When("Open The Url")]
@@ -30,7 +34,8 @@ namespace Selenium_Reqnrool.StepDefinitions
         [Then("Click Button")]
         public void ThenClickButton()
         {
-           driver.FindElement(By.XPath("//textarea[@name=\"q\"]")).SendKeys("jr NTR");
+           
+            driver.FindElement(By.XPath("//textarea[@name=\"q\"]")).SendKeys("jr NTR");
         }
 
     }
